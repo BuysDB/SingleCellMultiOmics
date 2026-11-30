@@ -352,8 +352,8 @@ class Fragment():
             # Write fragment size:
             if self.safe_span:
                 self.set_meta('fS', self.get_fragment_size())
-                self.set_meta('fe', self.span[1])
-                self.set_meta('fs', self.span[2])
+                self.set_meta('fe', self.span[2])
+                self.set_meta('fs', self.span[1])
             else:
                 self.remove_meta('fS')
 
@@ -1042,11 +1042,13 @@ class SingleEndTranscriptFragment(Fragment, FeatureAnnotatedObject):
             strand = ('-' if read_strand else '+')
             read.set_tag('mr',strand)
             for start, end in read.get_blocks():
-
+                # pysam blocks are half-open [start, end), but the feature
+                # container stores closed intervals, so query until the last
+                # aligned base:
                 for hit in self.features.findFeaturesBetween(
                         chromosome=read.reference_name,
                         sampleStart=start,
-                        sampleEnd=end,
+                        sampleEnd=end - 1,
                         strand=(None if self.stranded is None else strand)) :
 
                     hit_start, hit_end, hit_id, hit_strand, hit_ids = hit

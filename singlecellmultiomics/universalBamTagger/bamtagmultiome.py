@@ -3,13 +3,13 @@
 import pysam
 from pysamiterators import MatePairIteratorIncludingNonProper
 from itertools import chain
-from singlecellmultiomics.molecule import MoleculeIterator, ReadIterator
+from singlecellmultiomics.molecule import MoleculeIterator, ReadIterator, misc_alt_contig_molecule_generator
 import singlecellmultiomics
 import singlecellmultiomics.molecule
 from singlecellmultiomics.molecule.consensus import calculate_consensus
 import singlecellmultiomics.fragment
 from singlecellmultiomics.bamProcessing.bamFunctions import sorted_bam_file, get_reference_from_pysam_alignmentFile, write_program_tag, MapabilityReader, verify_and_fix_bam,add_blacklisted_region
-from singlecellmultiomics.utils import is_main_chromosome
+from singlecellmultiomics.utils import is_main_chromosome, MISC_ALT_CONTIGS_SCMO
 from singlecellmultiomics.utils.submission import submit_job
 import singlecellmultiomics.alleleTools
 from singlecellmultiomics.universalBamTagger.customreads import CustomAssingmentQueryNameFlagger, BulkFlagger
@@ -32,9 +32,10 @@ from datetime import datetime
 from time import sleep
 import shutil
 # Supress [E::idx_find_and_load] Could not retrieve index file for, see https://github.com/pysam-developers/pysam/issues/939
-
-__version__ = '1.1'
 pysam.set_verbosity(0)
+
+__version__ = '1.2'
+
 
 argparser = argparse.ArgumentParser(
     formatter_class=argparse.ArgumentDefaultsHelpFormatter,
@@ -291,7 +292,8 @@ def tag_multiome_multi_processing(
         one_contig_per_process: bool =False,
         additional_args: dict = None,
         n_threads=None,
-        job_bed_file: str = None # Writes job blocks to a bed file for inspection
+        job_bed_file: str = None, # Writes job blocks to a bed file for inspection
+        alt_contigs_only: bool = False
     ):
 
     assert bp_per_job is not None
@@ -309,11 +311,16 @@ def tag_multiome_multi_processing(
     else:
         contig_blacklist = []
 
+    include_unmapped = molecule_iterator_args.get('contig') is None and molecule_iterator in (None, MoleculeIterator) # Include unmapped reads when no specific contig is requested
+
     if molecule_iterator_args.get('contig',None) is not None:
         assert molecule_iterator_args.get('start') is None, 'regions are not implemented'
         contig_whitelist = [molecule_iterator_args['contig']]
+    elif alt_contigs_only:
+        # -contig MISC_ALT_CONTIGS_SCMO: pools all non-main contigs into one job
+        contig_whitelist = [contig for contig in get_contigs_with_reads(input_bam_path) if (not contig in contig_blacklist and not is_main_chromosome(contig))]
     else:
-        contig_whitelist = [contig for contig in get_contigs_with_reads(input_bam_path) if not contig in contig_blacklist]
+        contig_whitelist = [contig for contig in get_contigs_with_reads(input_bam_path) if (not contig in contig_blacklist and contig != '*')]
 
     for prune in ['start', 'end', 'contig', 'progress_callback_function','alignments']:
         if prune in molecule_iterator_args:
@@ -321,7 +328,7 @@ def tag_multiome_multi_processing(
 
     iteration_args = {
         'molecule_iterator_args': molecule_iterator_args,
-        'molecule_iterator_class': MoleculeIterator
+        'molecule_iterator_class': molecule_iterator or MoleculeIterator  # A custom molecule iterator can be passed, when None is specified the default is used
     }
 
     if blacklist_path is not None:
@@ -333,9 +340,11 @@ def tag_multiome_multi_processing(
         # Still put very small contigs together (<100000 bp)
         small_contig_threshold = 100000
 
-        job_gen =  [[('*',None,None,None,None),],]
+        job_gen =  [[('*',None,None,None,None),],] if include_unmapped else []
         small_contigs_jobs = []
         for contig,contig_len in get_contigs_with_reads(input_bam_path, True):
+            if contig == '*' or not contig in contig_whitelist: # Unmapped reads are handled by the dedicated task above
+                continue
             if contig_len<small_contig_threshold:
                 small_contigs_jobs.append( (contig,None,None,None,None) )
             else:
@@ -356,7 +365,7 @@ def tag_multiome_multi_processing(
             )
 
         # Chunk into jobs of roughly equal size: (A single job will process multiple segments)
-        job_gen =  [[('*',None,None,None,None),],] + list(bp_chunked(regions, bp_per_job))
+        job_gen = ([[('*',None,None,None,None),],] if include_unmapped else []) + list(bp_chunked(regions, bp_per_job))
 
 
     if job_bed_file is not None:
@@ -497,12 +506,14 @@ def tag_multiome_single_thread(
 
 
     molecule_iterator_args_wo_alignment = {k:v for k, v in molecule_iterator_args.items() if k != 'alignments'}
-    molecule_iterator_args_wo_alignment_unmapped = molecule_iterator_args_wo_alignment.copy()
-    molecule_iterator_args_wo_alignment_unmapped['contig'] = '*'
-
-    molecule_iterator_exec = chain(
-                molecule_iterator(input_bam, **molecule_iterator_args_wo_alignment_unmapped), molecule_iterator(input_bam, **molecule_iterator_args_wo_alignment),
-                )
+    if molecule_iterator_args_wo_alignment.get('contig') is None:
+        molecule_iterator_args_wo_alignment_unmapped = molecule_iterator_args_wo_alignment.copy()
+        molecule_iterator_args_wo_alignment_unmapped['contig'] = '*'
+        molecule_iterator_exec = chain(
+                    molecule_iterator(input_bam, **molecule_iterator_args_wo_alignment_unmapped), molecule_iterator(input_bam, **molecule_iterator_args_wo_alignment),
+                    )
+    else:
+        molecule_iterator_exec = molecule_iterator(input_bam, **molecule_iterator_args_wo_alignment)
 
 
     print('Params:',molecule_iterator_args)
@@ -647,7 +658,6 @@ def run_multiome_tagging(args):
 
     """
 
-    MISC_ALT_CONTIGS_SCMO = 'MISC_ALT_CONTIGS_SCMO'
     every_fragment_as_molecule = args.every_fragment_as_molecule
     skip_contig = set(args.skip_contig.split(',')) if args.skip_contig is not None else set()
 
@@ -1012,9 +1022,11 @@ def run_multiome_tagging(args):
         contig = args.contig
 
     # This decides to only extract a single genomic region:
-    if args.region_start is not None:
-        if args.region_end is None:
-            raise ValueError('When supplying -region_start then also supply -region_end')
+    if args.region_start is not None or args.region_end is not None:
+        if args.region_start is None or args.region_end is None:
+            raise ValueError('For region selection both -region_start and -region_end are required')
+        if args.contig is None or args.contig == MISC_ALT_CONTIGS_SCMO:
+            raise ValueError('A region (-region_start/-region_end) requires a single contig to be specified with -contig')
         region_start = args.region_start
         region_end = args.region_end
     else:
@@ -1085,16 +1097,10 @@ def run_multiome_tagging(args):
 
     if args.contig == MISC_ALT_CONTIGS_SCMO:
         # When MISC_ALT_CONTIGS_SCMO is set as argument, all molecules with reads
-        # mapping to a contig returning True from the is_main_chromosome
+        # mapping to a contig returning False from the is_main_chromosome
         # function are used
 
-        def Misc_contig_molecule_generator(input_bam, **molecule_iterator_args):
-            for reference in input_bam.references:
-                if not is_main_chromosome(reference):
-                    molecule_iterator_args['contig'] = reference
-                    yield from MoleculeIterator(input_bam, **molecule_iterator_args)
-
-        molecule_iterator = Misc_contig_molecule_generator
+        molecule_iterator = misc_alt_contig_molecule_generator
     else:
         molecule_iterator = MoleculeIterator
 
@@ -1135,24 +1141,26 @@ def run_multiome_tagging(args):
 
             found_alts = 0
             files_to_merge = []
-            for ci,chrom in enumerate([_chrom  for _chrom in
+            contigs_to_process = [_chrom  for _chrom in
                         (list(input_bam.references) + [MISC_ALT_CONTIGS_SCMO])
-                        if not _chrom in skip_contig]):
+                        if not _chrom in skip_contig]
+            if input_bam.unmapped > 0 and '*' not in skip_contig:
+                contigs_to_process = ['*'] + contigs_to_process
 
-                if not is_main_chromosome(chrom):
+            for ci,chrom in enumerate(contigs_to_process):
+                if chrom != '*' and not is_main_chromosome(chrom):
                     found_alts += 1
                     continue
                 if chrom == MISC_ALT_CONTIGS_SCMO and found_alts == 0:
                     continue
-
-                temp_bam_path = f'{temp_prefix}_{chrom}.bam'
+                temp_bam_path = f"{temp_prefix}_{chrom.replace('*', 'unmapped')}.bam" # No star in the filename
 
                 if os.path.exists(temp_bam_path):
                     print(f"Removing existing temporary file {temp_bam_path}")
                     os.remove(temp_bam_path)
 
                 arguments = " ".join(
-                    [x for x in sys.argv if not x == args.o and x != '-o']) + f" -contig {chrom} -o {temp_bam_path}"
+                    [x for x in sys.argv if not x == args.o and x != '-o']) + f" -contig '{chrom}' -o {temp_bam_path}"
                 files_to_merge.append(temp_bam_path)
                 if consensus_model_path is not None:
                     arguments += f' -consensus_model {consensus_model_path}'
@@ -1256,7 +1264,8 @@ def run_multiome_tagging(args):
                                       fragment_size=fragment_size, blacklist_path=args.blacklist,bp_per_job=bp_per_job,
                                       bp_per_segment=bp_per_segment, temp_folder_root=args.temp_folder, max_time_per_segment=max_time_per_segment,
                                       additional_args=consensus_model_args, n_threads=args.tagthreads, one_contig_per_process=one_contig_per_process,
-                                      job_bed_file=args.jobbed
+                                      job_bed_file=args.jobbed, 
+                                      alt_contigs_only=(args.contig == MISC_ALT_CONTIGS_SCMO)
                                       )
     else:
 
