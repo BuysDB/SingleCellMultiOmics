@@ -31,7 +31,8 @@ autodoc_mock_imports = [
     'statsmodels',
     'snakemake',
     'scanpy',
-    'imageio'
+    'imageio',
+    'networkx'
 ]
 
 # -- General configuration ------------------------------------------------
@@ -48,6 +49,7 @@ extensions = [
     'myst_parser',
     'sphinx.ext.autosummary',
     'sphinx.ext.autodoc',
+    'sphinx.ext.intersphinx',
     'sphinx.ext.coverage',
     #'sphinx.ext.mathjax',
     'sphinx.ext.viewcode',
@@ -66,6 +68,17 @@ napoleon_use_ivar = False
 napoleon_use_param = True
 napoleon_use_rtype = True
 add_module_names = False
+
+
+autodoc_member_order = 'bysource'
+
+intersphinx_mapping = {
+    'python': ('https://docs.python.org/3/', None),
+    'numpy': ('https://numpy.org/doc/stable/', None),
+    'scipy': ('https://docs.scipy.org/doc/scipy/', None),
+    'pysam': ('https://pysam.readthedocs.io/en/latest/', None),
+}
+intersphinx_timeout = 20
 
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['_templates', 'theme_templates']
