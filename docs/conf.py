@@ -31,7 +31,7 @@ autodoc_mock_imports = [
     'statsmodels',
     'snakemake',
     'scanpy',
-    'imageio',
+    'imageio'
 ]
 
 # -- General configuration ------------------------------------------------

@@ -9,14 +9,13 @@ singlecellmultiomics.libraryDetection.sequencingLibraryListing module
 
 .. automodule:: singlecellmultiomics.libraryDetection.sequencingLibraryListing
    :members:
-   :undoc-members:
    :show-inheritance:
-
+   :undoc-members:
 
 Module contents
 ---------------
 
 .. automodule:: singlecellmultiomics.libraryDetection
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

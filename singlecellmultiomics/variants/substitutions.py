@@ -47,13 +47,14 @@ def substitution_plot(pattern_counts: dict,
     Args:
         pattern_counts(OrderedDict) : Dictionary containing the substitutions to plot.
             Use variants.vcf_to_variant_contexts to create it.
-            Format:
-            ```OrderedDict([(('ACA', 'A'), 0),
-                 (('ACC', 'A'), 1),
-                 (('ACG', 'A'), 0),
-                 ...
-                 (('TTG', 'G'), 0),
-                 (('TTT', 'G'), 0)])```
+            Format::
+
+                OrderedDict([(('ACA', 'A'), 0),
+                     (('ACC', 'A'), 1),
+                     (('ACG', 'A'), 0),
+                     ...
+                     (('TTG', 'G'), 0),
+                     (('TTT', 'G'), 0)])
 
         figsize(tuple) : size of the figure to create
 
@@ -63,9 +64,9 @@ def substitution_plot(pattern_counts: dict,
 
         add_main_group_labels(bool) : Add conversion group labels to top of plot
 
-         **plot_args : Additional argument to pass to .plot()
+        ``**plot_args`` : Additional argument to pass to .plot()
 
-    Returns
+    Returns:
         fig : handle to the figure
         ax : handle to the axis
 

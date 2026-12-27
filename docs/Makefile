@@ -14,6 +14,7 @@ help:
 
 apidoc:
 	sphinx-apidoc -f -o source ../singlecellmultiomics
+	rm -f source/modules.rst
 
 .PHONY: help Makefile apidoc
 

@@ -9,14 +9,13 @@ singlecellmultiomics.tagtools.tagtools module
 
 .. automodule:: singlecellmultiomics.tagtools.tagtools
    :members:
-   :undoc-members:
    :show-inheritance:
-
+   :undoc-members:
 
 Module contents
 ---------------
 
 .. automodule:: singlecellmultiomics.tagtools
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

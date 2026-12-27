@@ -6,7 +6,7 @@ def pool_wrapper(args):
         f, kwargs : f is the function to call, kwargs a dictionary of arguments to pass to f
 
     Returns:
-        return value of f called with **kwargs
+        return value of f called with ``**kwargs``
     """
     f, kwargs =  args
     return f(**kwargs)

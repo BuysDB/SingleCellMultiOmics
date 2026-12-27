@@ -9,14 +9,13 @@ singlecellmultiomics.barcodeFileParser.barcodeFileParser module
 
 .. automodule:: singlecellmultiomics.barcodeFileParser.barcodeFileParser
    :members:
-   :undoc-members:
    :show-inheritance:
-
+   :undoc-members:
 
 Module contents
 ---------------
 
 .. automodule:: singlecellmultiomics.barcodeFileParser
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

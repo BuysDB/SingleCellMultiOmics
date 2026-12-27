@@ -89,7 +89,7 @@ class GenomicPlot():
         ylabel (str) : Label for the x-axis, by default this is Cells
 
         mask (pd.Dataframe)  : boolean dataframe, values which are True will be masked
-        **kwargs : Arguments which will be passed to seaborn.clustermap
+        ``**kwargs`` : Arguments which will be passed to seaborn.clustermap
 
         """
         if cmap=='bwrm':
@@ -211,17 +211,20 @@ class GenomicPlot():
 
 def plot_plate_layout(plate_layout:dict , welllabel2coord:dict , suptitle="Plate layout", cmap=None,class_colors=None, plot_plate_kwargs=None) -> dict:
     """
-    Plate layout is a dictionary of:
-    'D10': 'condition A'
-    'D11': 'condition B',
-    etc.
+    Plate layout is a dictionary of::
+
+        'D10': 'condition A'
+        'D11': 'condition B',
+        etc.
+
     use "empty" for empty wells
 
-    welllabel2coord:
-    {'A0': (0, 0),
-     'A1': (0, 1),
-     'A2': (0, 2),
-     'A3': (0, 3), .. }
+    welllabel2coord::
+
+        {'A0': (0, 0),
+         'A1': (0, 1),
+         'A2': (0, 2),
+         'A3': (0, 3), .. }
     """
     states = list(set(plate_layout.values()).difference(set(['empty'])))
     state_to_index = {state: i for i,state in enumerate(states)}

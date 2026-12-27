@@ -1,6 +1,6 @@
 import statsmodels.api as sm
 import numpy as np
-from scipy import stats
+import scipy.stats
 from copy import copy
 import pandas as pd
 import statsmodels.formula.api as smf
@@ -18,7 +18,7 @@ def calculate_nested_f_statistic(small_model, big_model):
     df_numerator = addtl_params
     # use fitted values to obtain n_obs from model object:
     df_denom = (big_model.fittedvalues.shape[0] - big_model.df_model)
-    p_value = stats.f.sf(f_stat, df_numerator, df_denom)
+    p_value = scipy.stats.f.sf(f_stat, df_numerator, df_denom)
     return (f_stat, p_value)
 
 

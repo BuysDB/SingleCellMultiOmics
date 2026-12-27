@@ -10,7 +10,7 @@ def pileup_truncated(bam,contig, start, stop,**kwargs):
     contig(str) : contig to perform pileup
     start(int) : coordinate of first colummn (zero based)
     stop(int) : coordinate of last column (exclusive)
-    **kwargs : arguments to pass to pysam.AlignmentFile.IteratorColumn
+    ``**kwargs`` : arguments to pass to pysam.AlignmentFile.IteratorColumn
     """
     has_coord, rtid, rstart, rstop = bam.parse_region(contig, start, stop )
     yield from IteratorColumnRegion(bam,
@@ -45,7 +45,8 @@ def mate_pileup(alignments, contig, position,**kwargs):
     """
     Extract all fragments (R1, and R2) which overlap with the supplied position
 
-    Example:
+    Example::
+
         >>> alignments = pysam.AlignmentFile('example.bam')
         >>> piled_reads = dict()
         >>> obs = collections.Counter()

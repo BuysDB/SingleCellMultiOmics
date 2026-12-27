@@ -6,7 +6,8 @@ import argparse
 def convert_scmo_to_cellranger(scmo_bam, cellranger_bam, n_threads=4):
     """
     Convert a SCMO bam file to a cellranger bam file
-    Adds these tags:
+    Adds these tags::
+
         BC to CB
         RX to UB
     """
@@ -27,7 +28,8 @@ def convert_scmo_to_cellranger(scmo_bam, cellranger_bam, n_threads=4):
 def convert_scmo_to_dropseq(scmo_bam, dropseq_bam, n_threads=4):
     """
     Convert a SCMO bam file to a dropseq bam file
-    Adds these tags:
+    Adds these tags::
+
         BC to XC
         RX to XM
     """
