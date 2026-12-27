@@ -74,17 +74,28 @@ class TestClusterLocal(unittest.TestCase):
                 os.remove(path)
         shutil.rmtree(cls.cluster_dir, ignore_errors=True)
 
+    def get_cluster_job_errors(self) -> str:
+        """Tail of every non-empty cluster stderr file"""
+        errors = []
+        for path in sorted(glob.glob(os.path.join(self.cluster_dir, '*.stderr'))):
+            with open(path) as stderr_file:
+                text = stderr_file.read().strip()
+            if text:
+                errors.append(f'{path}:\n{text[-500:]}')
+        return '\n'.join(errors) or 'no cluster stderr output'
+
     def test_cluster_local_roundtrip(self):
         result = run_cli([self.bam_path, '-method', 'qflag', '--cluster', '-sched', 'local',
                           '-clusterdir', self.cluster_dir, '-o', self.write_path])
         self.assertEqual(result.returncode, 0, msg=result.stderr[-2000:])
         # The local scheduler runs all jobs synchronously, the merge job writes:
         with open(self.write_path.replace('.bam', '.status.txt')) as status_file:
-            self.assertIn('All done', status_file.read())
-        # Every read must occur exactly once in the merged file, unmapped reads included:
+            status = status_file.read()
+        self.assertIn('All done', status,
+                      msg=f'status file: {status!r}\nCluster job errors:\n{self.get_cluster_job_errors()}')
+        # Every read must occur exactly once in the merged file (including unmapped reads)
         self.assertEqual(count_reads_by_name(self.write_path, READ_NAMES),
                          {name: 1 for name in READ_NAMES})
-        # The temporary contig bams and their status markers must be cleaned up:
         temp_dir = os.path.dirname(os.path.abspath(self.write_path))
         self.assertEqual(glob.glob(os.path.join(temp_dir, 'SCMO_*')), [])
 
