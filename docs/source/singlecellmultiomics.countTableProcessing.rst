@@ -1,10 +1,10 @@
-singlecellmultiomics.countTableProcessing package
+countTableProcessing package
 =================================================
 
 Submodules
 ----------
 
-singlecellmultiomics.countTableProcessing.correct\_count\_table\_bias module
+countTableProcessing.correct\_count\_table\_bias module
 ----------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.countTableProcessing.correct_count_table_bias
@@ -12,7 +12,7 @@ singlecellmultiomics.countTableProcessing.correct\_count\_table\_bias module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.countTableProcessing.downsampleDataFrame module
+countTableProcessing.downsampleDataFrame module
 --------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.countTableProcessing.downsampleDataFrame

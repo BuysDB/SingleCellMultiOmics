@@ -1,10 +1,10 @@
-singlecellmultiomics.pyutils package
+pyutils package
 ====================================
 
 Submodules
 ----------
 
-singlecellmultiomics.pyutils.handlelimiter module
+pyutils.handlelimiter module
 -------------------------------------------------
 
 .. automodule:: singlecellmultiomics.pyutils.handlelimiter
@@ -12,7 +12,7 @@ singlecellmultiomics.pyutils.handlelimiter module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.pyutils.pyutils module
+pyutils.pyutils module
 -------------------------------------------
 
 .. automodule:: singlecellmultiomics.pyutils.pyutils

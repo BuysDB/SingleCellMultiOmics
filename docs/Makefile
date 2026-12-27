@@ -14,6 +14,7 @@ help:
 
 apidoc:
 	sphinx-apidoc -f -o source ../singlecellmultiomics
+	python3 simplify_apidoc_titles.py source
 	rm -f source/modules.rst
 
 .PHONY: help Makefile apidoc

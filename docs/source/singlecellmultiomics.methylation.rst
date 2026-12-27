@@ -1,10 +1,10 @@
-singlecellmultiomics.methylation package
+methylation package
 ========================================
 
 Submodules
 ----------
 
-singlecellmultiomics.methylation.bam\_to\_methylation\_bw module
+methylation.bam\_to\_methylation\_bw module
 ----------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.methylation.bam_to_methylation_bw
@@ -12,7 +12,7 @@ singlecellmultiomics.methylation.bam\_to\_methylation\_bw module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.methylation.methylation module
+methylation.methylation module
 ---------------------------------------------------
 
 .. automodule:: singlecellmultiomics.methylation.methylation
@@ -20,7 +20,7 @@ singlecellmultiomics.methylation.methylation module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.methylation.methylationtab\_to\_bed module
+methylation.methylationtab\_to\_bed module
 ---------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.methylation.methylationtab_to_bed

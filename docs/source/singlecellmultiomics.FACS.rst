@@ -1,10 +1,10 @@
-singlecellmultiomics.FACS package
+FACS package
 =================================
 
 Submodules
 ----------
 
-singlecellmultiomics.FACS.facs module
+FACS.facs module
 -------------------------------------
 
 .. automodule:: singlecellmultiomics.FACS.facs
@@ -12,7 +12,7 @@ singlecellmultiomics.FACS.facs module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.FACS.trajectory module
+FACS.trajectory module
 -------------------------------------------
 
 .. automodule:: singlecellmultiomics.FACS.trajectory

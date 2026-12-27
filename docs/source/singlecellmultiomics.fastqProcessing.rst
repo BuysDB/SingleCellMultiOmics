@@ -1,10 +1,10 @@
-singlecellmultiomics.fastqProcessing package
+fastqProcessing package
 ============================================
 
 Submodules
 ----------
 
-singlecellmultiomics.fastqProcessing.fastqHandle module
+fastqProcessing.fastqHandle module
 -------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.fastqProcessing.fastqHandle
@@ -12,7 +12,7 @@ singlecellmultiomics.fastqProcessing.fastqHandle module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.fastqProcessing.fastqIterator module
+fastqProcessing.fastqIterator module
 ---------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.fastqProcessing.fastqIterator
@@ -20,7 +20,7 @@ singlecellmultiomics.fastqProcessing.fastqIterator module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.fastqProcessing.fastq\_filter\_by\_dt module
+fastqProcessing.fastq\_filter\_by\_dt module
 -----------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.fastqProcessing.fastq_filter_by_dt
@@ -28,7 +28,7 @@ singlecellmultiomics.fastqProcessing.fastq\_filter\_by\_dt module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.fastqProcessing.trim\_vasa module
+fastqProcessing.trim\_vasa module
 ------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.fastqProcessing.trim_vasa

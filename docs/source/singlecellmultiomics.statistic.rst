@@ -1,10 +1,10 @@
-singlecellmultiomics.statistic package
+statistic package
 ======================================
 
 Submodules
 ----------
 
-singlecellmultiomics.statistic.allele module
+statistic.allele module
 --------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.allele
@@ -12,7 +12,7 @@ singlecellmultiomics.statistic.allele module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.cellreadcount module
+statistic.cellreadcount module
 ---------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.cellreadcount
@@ -20,7 +20,7 @@ singlecellmultiomics.statistic.cellreadcount module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.conversions module
+statistic.conversions module
 -------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.conversions
@@ -28,7 +28,7 @@ singlecellmultiomics.statistic.conversions module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.datatype module
+statistic.datatype module
 ----------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.datatype
@@ -36,7 +36,7 @@ singlecellmultiomics.statistic.datatype module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.fragmentsize module
+statistic.fragmentsize module
 --------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.fragmentsize
@@ -44,7 +44,7 @@ singlecellmultiomics.statistic.fragmentsize module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.lorenz module
+statistic.lorenz module
 --------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.lorenz
@@ -52,7 +52,7 @@ singlecellmultiomics.statistic.lorenz module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.mappingquality module
+statistic.mappingquality module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.mappingquality
@@ -60,7 +60,7 @@ singlecellmultiomics.statistic.mappingquality module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.methylation module
+statistic.methylation module
 -------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.methylation
@@ -68,7 +68,7 @@ singlecellmultiomics.statistic.methylation module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.oversequencing module
+statistic.oversequencing module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.oversequencing
@@ -76,7 +76,7 @@ singlecellmultiomics.statistic.oversequencing module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.plate module
+statistic.plate module
 -------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.plate
@@ -84,7 +84,7 @@ singlecellmultiomics.statistic.plate module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.plate2 module
+statistic.plate2 module
 --------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.plate2
@@ -92,7 +92,7 @@ singlecellmultiomics.statistic.plate2 module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.readcount module
+statistic.readcount module
 -----------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.readcount
@@ -100,7 +100,7 @@ singlecellmultiomics.statistic.readcount module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.rejectionreasons module
+statistic.rejectionreasons module
 ------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.rejectionreasons
@@ -108,7 +108,7 @@ singlecellmultiomics.statistic.rejectionreasons module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.scchicligation module
+statistic.scchicligation module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.scchicligation
@@ -116,7 +116,7 @@ singlecellmultiomics.statistic.scchicligation module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.statistic module
+statistic.statistic module
 -----------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.statistic
@@ -124,7 +124,7 @@ singlecellmultiomics.statistic.statistic module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.tag module
+statistic.tag module
 -----------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.tag
@@ -132,7 +132,7 @@ singlecellmultiomics.statistic.tag module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.statistic.trimming module
+statistic.trimming module
 ----------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.trimming

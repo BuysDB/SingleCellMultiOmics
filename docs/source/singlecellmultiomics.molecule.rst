@@ -1,10 +1,10 @@
-singlecellmultiomics.molecule package
+molecule package
 =====================================
 
 Submodules
 ----------
 
-singlecellmultiomics.molecule.chic module
+molecule.chic module
 -----------------------------------------
 
 .. automodule:: singlecellmultiomics.molecule.chic
@@ -12,7 +12,7 @@ singlecellmultiomics.molecule.chic module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.molecule.consensus module
+molecule.consensus module
 ----------------------------------------------
 
 .. automodule:: singlecellmultiomics.molecule.consensus
@@ -20,7 +20,7 @@ singlecellmultiomics.molecule.consensus module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.molecule.featureannotatedmolecule module
+molecule.featureannotatedmolecule module
 -------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.molecule.featureannotatedmolecule
@@ -28,7 +28,7 @@ singlecellmultiomics.molecule.featureannotatedmolecule module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.molecule.filter module
+molecule.filter module
 -------------------------------------------
 
 .. automodule:: singlecellmultiomics.molecule.filter
@@ -36,7 +36,7 @@ singlecellmultiomics.molecule.filter module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.molecule.fourthiouridine module
+molecule.fourthiouridine module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.molecule.fourthiouridine
@@ -44,7 +44,7 @@ singlecellmultiomics.molecule.fourthiouridine module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.molecule.iterator module
+molecule.iterator module
 ---------------------------------------------
 
 .. automodule:: singlecellmultiomics.molecule.iterator
@@ -52,7 +52,7 @@ singlecellmultiomics.molecule.iterator module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.molecule.molecule module
+molecule.molecule module
 ---------------------------------------------
 
 .. automodule:: singlecellmultiomics.molecule.molecule
@@ -60,7 +60,7 @@ singlecellmultiomics.molecule.molecule module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.molecule.nlaIII module
+molecule.nlaIII module
 -------------------------------------------
 
 .. automodule:: singlecellmultiomics.molecule.nlaIII
@@ -68,7 +68,7 @@ singlecellmultiomics.molecule.nlaIII module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.molecule.rna module
+molecule.rna module
 ----------------------------------------
 
 .. automodule:: singlecellmultiomics.molecule.rna
@@ -76,7 +76,7 @@ singlecellmultiomics.molecule.rna module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.molecule.scartrace module
+molecule.scartrace module
 ----------------------------------------------
 
 .. automodule:: singlecellmultiomics.molecule.scartrace
@@ -84,7 +84,7 @@ singlecellmultiomics.molecule.scartrace module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.molecule.taps module
+molecule.taps module
 -----------------------------------------
 
 .. automodule:: singlecellmultiomics.molecule.taps

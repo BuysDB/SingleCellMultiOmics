@@ -1,10 +1,10 @@
-singlecellmultiomics.variants package
+variants package
 =====================================
 
 Submodules
 ----------
 
-singlecellmultiomics.variants.plotCovariates module
+variants.plotCovariates module
 ---------------------------------------------------
 
 .. automodule:: singlecellmultiomics.variants.plotCovariates
@@ -12,7 +12,7 @@ singlecellmultiomics.variants.plotCovariates module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.variants.postProcessVariants module
+variants.postProcessVariants module
 --------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.variants.postProcessVariants
@@ -20,7 +20,7 @@ singlecellmultiomics.variants.postProcessVariants module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.variants.substitutions module
+variants.substitutions module
 --------------------------------------------------
 
 .. automodule:: singlecellmultiomics.variants.substitutions
@@ -28,7 +28,7 @@ singlecellmultiomics.variants.substitutions module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.variants.variantWrapper module
+variants.variantWrapper module
 ---------------------------------------------------
 
 .. automodule:: singlecellmultiomics.variants.variantWrapper
@@ -36,7 +36,7 @@ singlecellmultiomics.variants.variantWrapper module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.variants.vcfFilterAlleleFreq module
+variants.vcfFilterAlleleFreq module
 --------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.variants.vcfFilterAlleleFreq
@@ -44,7 +44,7 @@ singlecellmultiomics.variants.vcfFilterAlleleFreq module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.variants.vcfMutProfiler module
+variants.vcfMutProfiler module
 ---------------------------------------------------
 
 .. automodule:: singlecellmultiomics.variants.vcfMutProfiler
@@ -52,7 +52,7 @@ singlecellmultiomics.variants.vcfMutProfiler module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.variants.vcf\_utils module
+variants.vcf\_utils module
 -----------------------------------------------
 
 .. automodule:: singlecellmultiomics.variants.vcf_utils

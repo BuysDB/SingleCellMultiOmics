@@ -1,10 +1,10 @@
-singlecellmultiomics.tagtools package
+tagtools package
 =====================================
 
 Submodules
 ----------
 
-singlecellmultiomics.tagtools.tagtools module
+tagtools.tagtools module
 ---------------------------------------------
 
 .. automodule:: singlecellmultiomics.tagtools.tagtools

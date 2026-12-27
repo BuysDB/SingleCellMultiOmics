@@ -1,10 +1,10 @@
-singlecellmultiomics.libraryDetection package
+libraryDetection package
 =============================================
 
 Submodules
 ----------
 
-singlecellmultiomics.libraryDetection.sequencingLibraryListing module
+libraryDetection.sequencingLibraryListing module
 ---------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.libraryDetection.sequencingLibraryListing

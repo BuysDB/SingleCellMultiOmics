@@ -1,10 +1,10 @@
-singlecellmultiomics.bamProcessing package
+bamProcessing package
 ==========================================
 
 Submodules
 ----------
 
-singlecellmultiomics.bamProcessing.alignment\_view module
+bamProcessing.alignment\_view module
 ---------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.alignment_view
@@ -12,7 +12,7 @@ singlecellmultiomics.bamProcessing.alignment\_view module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamAnalyzeCutDistances module
+bamProcessing.bamAnalyzeCutDistances module
 ----------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamAnalyzeCutDistances
@@ -20,7 +20,7 @@ singlecellmultiomics.bamProcessing.bamAnalyzeCutDistances module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamBinCounts module
+bamProcessing.bamBinCounts module
 ------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamBinCounts
@@ -28,7 +28,7 @@ singlecellmultiomics.bamProcessing.bamBinCounts module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamCompare module
+bamProcessing.bamCompare module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamCompare
@@ -36,7 +36,7 @@ singlecellmultiomics.bamProcessing.bamCompare module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamCopyNumber module
+bamProcessing.bamCopyNumber module
 -------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamCopyNumber
@@ -44,7 +44,7 @@ singlecellmultiomics.bamProcessing.bamCopyNumber module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamCountRegions module
+bamProcessing.bamCountRegions module
 ---------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamCountRegions
@@ -52,7 +52,7 @@ singlecellmultiomics.bamProcessing.bamCountRegions module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamDinucleotideDistribution module
+bamProcessing.bamDinucleotideDistribution module
 ---------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamDinucleotideDistribution
@@ -60,7 +60,7 @@ singlecellmultiomics.bamProcessing.bamDinucleotideDistribution module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamDuprate module
+bamProcessing.bamDuprate module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamDuprate
@@ -68,7 +68,7 @@ singlecellmultiomics.bamProcessing.bamDuprate module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamExtractNearMolecules module
+bamProcessing.bamExtractNearMolecules module
 -----------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamExtractNearMolecules
@@ -76,7 +76,7 @@ singlecellmultiomics.bamProcessing.bamExtractNearMolecules module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamExtractRandomPrimerStats module
+bamProcessing.bamExtractRandomPrimerStats module
 ---------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamExtractRandomPrimerStats
@@ -84,7 +84,7 @@ singlecellmultiomics.bamProcessing.bamExtractRandomPrimerStats module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamExtractSamples module
+bamProcessing.bamExtractSamples module
 -----------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamExtractSamples
@@ -92,7 +92,7 @@ singlecellmultiomics.bamProcessing.bamExtractSamples module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamExtractVariants module
+bamProcessing.bamExtractVariants module
 ------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamExtractVariants
@@ -100,7 +100,7 @@ singlecellmultiomics.bamProcessing.bamExtractVariants module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamFeatureDensityVisualisation module
+bamProcessing.bamFeatureDensityVisualisation module
 ------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamFeatureDensityVisualisation
@@ -108,7 +108,7 @@ singlecellmultiomics.bamProcessing.bamFeatureDensityVisualisation module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamFeatures module
+bamProcessing.bamFeatures module
 -----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamFeatures
@@ -116,7 +116,7 @@ singlecellmultiomics.bamProcessing.bamFeatures module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamFilter module
+bamProcessing.bamFilter module
 ---------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamFilter
@@ -124,7 +124,7 @@ singlecellmultiomics.bamProcessing.bamFilter module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamFunctions module
+bamProcessing.bamFunctions module
 ------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamFunctions
@@ -132,7 +132,7 @@ singlecellmultiomics.bamProcessing.bamFunctions module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamMappingRate module
+bamProcessing.bamMappingRate module
 --------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamMappingRate
@@ -140,7 +140,7 @@ singlecellmultiomics.bamProcessing.bamMappingRate module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamMatchGATKBQSRReport module
+bamProcessing.bamMatchGATKBQSRReport module
 ----------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamMatchGATKBQSRReport
@@ -148,7 +148,7 @@ singlecellmultiomics.bamProcessing.bamMatchGATKBQSRReport module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamMethylationCutDistance module
+bamProcessing.bamMethylationCutDistance module
 -------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamMethylationCutDistance
@@ -156,7 +156,7 @@ singlecellmultiomics.bamProcessing.bamMethylationCutDistance module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamMutProfiler module
+bamProcessing.bamMutProfiler module
 --------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamMutProfiler
@@ -164,7 +164,7 @@ singlecellmultiomics.bamProcessing.bamMutProfiler module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamOverseq module
+bamProcessing.bamOverseq module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamOverseq
@@ -172,7 +172,7 @@ singlecellmultiomics.bamProcessing.bamOverseq module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamPlateVisualisation module
+bamProcessing.bamPlateVisualisation module
 ---------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamPlateVisualisation
@@ -180,7 +180,7 @@ singlecellmultiomics.bamProcessing.bamPlateVisualisation module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamPlotRTstats module
+bamProcessing.bamPlotRTstats module
 --------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamPlotRTstats
@@ -188,7 +188,7 @@ singlecellmultiomics.bamProcessing.bamPlotRTstats module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamReadGroupFormat module
+bamProcessing.bamReadGroupFormat module
 ------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamReadGroupFormat
@@ -196,7 +196,7 @@ singlecellmultiomics.bamProcessing.bamReadGroupFormat module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamSetReadGroup module
+bamProcessing.bamSetReadGroup module
 ---------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamSetReadGroup
@@ -204,7 +204,7 @@ singlecellmultiomics.bamProcessing.bamSetReadGroup module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamSplitByTag module
+bamProcessing.bamSplitByTag module
 -------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamSplitByTag
@@ -212,7 +212,7 @@ singlecellmultiomics.bamProcessing.bamSplitByTag module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamTabulator module
+bamProcessing.bamTabulator module
 ------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamTabulator
@@ -220,7 +220,7 @@ singlecellmultiomics.bamProcessing.bamTabulator module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamToBigWig module
+bamProcessing.bamToBigWig module
 -----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamToBigWig
@@ -228,7 +228,7 @@ singlecellmultiomics.bamProcessing.bamToBigWig module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamToCountTable module
+bamProcessing.bamToCountTable module
 ---------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamToCountTable
@@ -236,7 +236,7 @@ singlecellmultiomics.bamProcessing.bamToCountTable module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamToMethylationAndCopyNumber module
+bamProcessing.bamToMethylationAndCopyNumber module
 -----------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamToMethylationAndCopyNumber
@@ -244,7 +244,7 @@ singlecellmultiomics.bamProcessing.bamToMethylationAndCopyNumber module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamToMethylationCalls module
+bamProcessing.bamToMethylationCalls module
 ---------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamToMethylationCalls
@@ -252,7 +252,7 @@ singlecellmultiomics.bamProcessing.bamToMethylationCalls module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamToNucleosomePositions module
+bamProcessing.bamToNucleosomePositions module
 ------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamToNucleosomePositions
@@ -260,7 +260,7 @@ singlecellmultiomics.bamProcessing.bamToNucleosomePositions module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.bamToRNACounts module
+bamProcessing.bamToRNACounts module
 --------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.bamToRNACounts
@@ -268,7 +268,7 @@ singlecellmultiomics.bamProcessing.bamToRNACounts module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.estimateTapsConversionEfficiency module
+bamProcessing.estimateTapsConversionEfficiency module
 --------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.estimateTapsConversionEfficiency
@@ -276,7 +276,7 @@ singlecellmultiomics.bamProcessing.estimateTapsConversionEfficiency module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.pileup module
+bamProcessing.pileup module
 ------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.pileup
@@ -284,7 +284,7 @@ singlecellmultiomics.bamProcessing.pileup module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.plotRegion module
+bamProcessing.plotRegion module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.plotRegion
@@ -292,7 +292,7 @@ singlecellmultiomics.bamProcessing.plotRegion module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.scmoConvert module
+bamProcessing.scmoConvert module
 -----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.scmoConvert
@@ -300,7 +300,7 @@ singlecellmultiomics.bamProcessing.scmoConvert module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.soft\_clip\_filter module
+bamProcessing.soft\_clip\_filter module
 ------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.soft_clip_filter
@@ -308,7 +308,7 @@ singlecellmultiomics.bamProcessing.soft\_clip\_filter module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.split\_bam\_by\_cluster module
+bamProcessing.split\_bam\_by\_cluster module
 -----------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.split_bam_by_cluster
@@ -316,7 +316,7 @@ singlecellmultiomics.bamProcessing.split\_bam\_by\_cluster module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.split\_double\_BAM module
+bamProcessing.split\_double\_BAM module
 ------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.split_double_BAM
@@ -324,7 +324,7 @@ singlecellmultiomics.bamProcessing.split\_double\_BAM module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.structureTensor module
+bamProcessing.structureTensor module
 ---------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.structureTensor
@@ -332,7 +332,7 @@ singlecellmultiomics.bamProcessing.structureTensor module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.bamProcessing.variantStats module
+bamProcessing.variantStats module
 ------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.bamProcessing.variantStats

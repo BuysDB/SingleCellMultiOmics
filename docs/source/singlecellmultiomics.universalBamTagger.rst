@@ -1,10 +1,10 @@
-singlecellmultiomics.universalBamTagger package
+universalBamTagger package
 ===============================================
 
 Submodules
 ----------
 
-singlecellmultiomics.universalBamTagger.4SUtagger module
+universalBamTagger.4SUtagger module
 --------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.4SUtagger
@@ -12,7 +12,7 @@ singlecellmultiomics.universalBamTagger.4SUtagger module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.bamtagmultiome module
+universalBamTagger.bamtagmultiome module
 -------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.bamtagmultiome
@@ -20,7 +20,7 @@ singlecellmultiomics.universalBamTagger.bamtagmultiome module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.customreads module
+universalBamTagger.customreads module
 ----------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.customreads
@@ -28,7 +28,7 @@ singlecellmultiomics.universalBamTagger.customreads module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.digest module
+universalBamTagger.digest module
 -----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.digest
@@ -36,7 +36,7 @@ singlecellmultiomics.universalBamTagger.digest module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.mspjI module
+universalBamTagger.mspjI module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.mspjI
@@ -44,7 +44,7 @@ singlecellmultiomics.universalBamTagger.mspjI module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.nlaIII module
+universalBamTagger.nlaIII module
 -----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.nlaIII
@@ -52,7 +52,7 @@ singlecellmultiomics.universalBamTagger.nlaIII module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.rna module
+universalBamTagger.rna module
 --------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.rna
@@ -60,7 +60,7 @@ singlecellmultiomics.universalBamTagger.rna module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.scar module
+universalBamTagger.scar module
 ---------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.scar
@@ -68,7 +68,7 @@ singlecellmultiomics.universalBamTagger.scar module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.scchic module
+universalBamTagger.scchic module
 -----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.scchic
@@ -76,7 +76,7 @@ singlecellmultiomics.universalBamTagger.scchic module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.tag module
+universalBamTagger.tag module
 --------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.tag
@@ -84,7 +84,7 @@ singlecellmultiomics.universalBamTagger.tag module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.tagging module
+universalBamTagger.tagging module
 ------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.tagging
@@ -92,7 +92,7 @@ singlecellmultiomics.universalBamTagger.tagging module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.taps module
+universalBamTagger.taps module
 ---------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.taps
@@ -100,7 +100,7 @@ singlecellmultiomics.universalBamTagger.taps module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.tapsTabulator module
+universalBamTagger.tapsTabulator module
 ------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.tapsTabulator
@@ -108,7 +108,7 @@ singlecellmultiomics.universalBamTagger.tapsTabulator module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.tapsTagger module
+universalBamTagger.tapsTagger module
 ---------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.tapsTagger
@@ -116,7 +116,7 @@ singlecellmultiomics.universalBamTagger.tapsTagger module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.universalBamTagger.universalBamTagger module
+universalBamTagger.universalBamTagger module
 -----------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.universalBamTagger

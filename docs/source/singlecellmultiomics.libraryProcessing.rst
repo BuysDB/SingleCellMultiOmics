@@ -1,10 +1,10 @@
-singlecellmultiomics.libraryProcessing package
+libraryProcessing package
 ==============================================
 
 Submodules
 ----------
 
-singlecellmultiomics.libraryProcessing.libraryStatistics module
+libraryProcessing.libraryStatistics module
 ---------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.libraryProcessing.libraryStatistics
@@ -12,7 +12,7 @@ singlecellmultiomics.libraryProcessing.libraryStatistics module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.libraryProcessing.sample\_sheet module
+libraryProcessing.sample\_sheet module
 -----------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.libraryProcessing.sample_sheet
@@ -20,7 +20,7 @@ singlecellmultiomics.libraryProcessing.sample\_sheet module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.libraryProcessing.scsortchicfeaturedensitytable module
+libraryProcessing.scsortchicfeaturedensitytable module
 ---------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.libraryProcessing.scsortchicfeaturedensitytable
@@ -28,7 +28,7 @@ singlecellmultiomics.libraryProcessing.scsortchicfeaturedensitytable module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.libraryProcessing.scsortchicqc module
+libraryProcessing.scsortchicqc module
 ----------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.libraryProcessing.scsortchicqc
@@ -36,7 +36,7 @@ singlecellmultiomics.libraryProcessing.scsortchicqc module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.libraryProcessing.scsortchicstats module
+libraryProcessing.scsortchicstats module
 -------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.libraryProcessing.scsortchicstats

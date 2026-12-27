@@ -1,10 +1,10 @@
-singlecellmultiomics.fragment package
+fragment package
 =====================================
 
 Submodules
 ----------
 
-singlecellmultiomics.fragment.chic module
+fragment.chic module
 -----------------------------------------
 
 .. automodule:: singlecellmultiomics.fragment.chic
@@ -12,7 +12,7 @@ singlecellmultiomics.fragment.chic module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.fragment.fragment module
+fragment.fragment module
 ---------------------------------------------
 
 .. automodule:: singlecellmultiomics.fragment.fragment
@@ -20,7 +20,7 @@ singlecellmultiomics.fragment.fragment module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.fragment.nlaIII module
+fragment.nlaIII module
 -------------------------------------------
 
 .. automodule:: singlecellmultiomics.fragment.nlaIII
@@ -28,7 +28,7 @@ singlecellmultiomics.fragment.nlaIII module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.fragment.scartrace module
+fragment.scartrace module
 ----------------------------------------------
 
 .. automodule:: singlecellmultiomics.fragment.scartrace

@@ -1,10 +1,10 @@
-singlecellmultiomics.features package
+features package
 =====================================
 
 Submodules
 ----------
 
-singlecellmultiomics.features.exonGTFtoIntronGTF module
+features.exonGTFtoIntronGTF module
 -------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.features.exonGTFtoIntronGTF
@@ -12,7 +12,7 @@ singlecellmultiomics.features.exonGTFtoIntronGTF module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.features.features module
+features.features module
 ---------------------------------------------
 
 .. automodule:: singlecellmultiomics.features.features

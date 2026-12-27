@@ -1,10 +1,10 @@
-singlecellmultiomics.utils package
+utils package
 ==================================
 
 Submodules
 ----------
 
-singlecellmultiomics.utils.base\_call\_covariates module
+utils.base\_call\_covariates module
 --------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.base_call_covariates
@@ -12,7 +12,7 @@ singlecellmultiomics.utils.base\_call\_covariates module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.bdbbio module
+utils.bdbbio module
 ----------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.bdbbio
@@ -20,7 +20,7 @@ singlecellmultiomics.utils.bdbbio module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.bdbplot module
+utils.bdbplot module
 -----------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.bdbplot
@@ -28,7 +28,7 @@ singlecellmultiomics.utils.bdbplot module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.bdbsstats module
+utils.bdbsstats module
 -------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.bdbsstats
@@ -36,7 +36,7 @@ singlecellmultiomics.utils.bdbsstats module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.bigWigDiff module
+utils.bigWigDiff module
 --------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.bigWigDiff
@@ -44,7 +44,7 @@ singlecellmultiomics.utils.bigWigDiff module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.binning module
+utils.binning module
 -----------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.binning
@@ -52,7 +52,7 @@ singlecellmultiomics.utils.binning module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.blockzip module
+utils.blockzip module
 ------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.blockzip
@@ -60,7 +60,7 @@ singlecellmultiomics.utils.blockzip module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.copyNumberStatePlotter module
+utils.copyNumberStatePlotter module
 --------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.copyNumberStatePlotter
@@ -68,7 +68,7 @@ singlecellmultiomics.utils.copyNumberStatePlotter module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.export module
+utils.export module
 ----------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.export
@@ -76,7 +76,7 @@ singlecellmultiomics.utils.export module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.ftp\_upload module
+utils.ftp\_upload module
 ---------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.ftp_upload
@@ -84,7 +84,7 @@ singlecellmultiomics.utils.ftp\_upload module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.html module
+utils.html module
 --------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.html
@@ -92,7 +92,7 @@ singlecellmultiomics.utils.html module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.iteration module
+utils.iteration module
 -------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.iteration
@@ -100,7 +100,7 @@ singlecellmultiomics.utils.iteration module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.lda module
+utils.lda module
 -------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.lda
@@ -108,7 +108,7 @@ singlecellmultiomics.utils.lda module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.organoidTools module
+utils.organoidTools module
 -----------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.organoidTools
@@ -116,7 +116,7 @@ singlecellmultiomics.utils.organoidTools module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.pandas module
+utils.pandas module
 ----------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.pandas
@@ -124,7 +124,7 @@ singlecellmultiomics.utils.pandas module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.path module
+utils.path module
 --------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.path
@@ -132,7 +132,7 @@ singlecellmultiomics.utils.path module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.plotting module
+utils.plotting module
 ------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.plotting
@@ -140,7 +140,7 @@ singlecellmultiomics.utils.plotting module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.poolutils module
+utils.poolutils module
 -------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.poolutils
@@ -148,7 +148,7 @@ singlecellmultiomics.utils.poolutils module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.prefetch module
+utils.prefetch module
 ------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.prefetch
@@ -156,7 +156,7 @@ singlecellmultiomics.utils.prefetch module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.sequtils module
+utils.sequtils module
 ------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.sequtils
@@ -164,7 +164,7 @@ singlecellmultiomics.utils.sequtils module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.stats module
+utils.stats module
 ---------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.stats
@@ -172,7 +172,7 @@ singlecellmultiomics.utils.stats module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.utils.submission module
+utils.submission module
 --------------------------------------------
 
 .. automodule:: singlecellmultiomics.utils.submission

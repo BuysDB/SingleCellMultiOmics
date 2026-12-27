@@ -1,10 +1,10 @@
-singlecellmultiomics.barcodeFileParser package
+barcodeFileParser package
 ==============================================
 
 Submodules
 ----------
 
-singlecellmultiomics.barcodeFileParser.barcodeFileParser module
+barcodeFileParser.barcodeFileParser module
 ---------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.barcodeFileParser.barcodeFileParser

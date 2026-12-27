@@ -1,10 +1,10 @@
-singlecellmultiomics.tags package
+tags package
 =================================
 
 Submodules
 ----------
 
-singlecellmultiomics.tags.tags module
+tags.tags module
 -------------------------------------
 
 .. automodule:: singlecellmultiomics.tags.tags
@@ -12,7 +12,7 @@ singlecellmultiomics.tags.tags module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.tags.write\_tags\_md module
+tags.write\_tags\_md module
 ------------------------------------------------
 
 .. automodule:: singlecellmultiomics.tags.write_tags_md

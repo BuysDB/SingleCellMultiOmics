@@ -1,4 +1,4 @@
-singlecellmultiomics package
+Package overview
 ============================
 
 Subpackages
@@ -32,7 +32,7 @@ Subpackages
 Submodules
 ----------
 
-singlecellmultiomics.version module
+version module
 -----------------------------------
 
 .. automodule:: singlecellmultiomics.version

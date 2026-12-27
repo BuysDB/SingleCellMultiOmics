@@ -1,4 +1,4 @@
-singlecellmultiomics.modularDemultiplexer package
+modularDemultiplexer package
 =================================================
 
 Subpackages
@@ -12,7 +12,7 @@ Subpackages
 Submodules
 ----------
 
-singlecellmultiomics.modularDemultiplexer.baseDemultiplexMethods module
+modularDemultiplexer.baseDemultiplexMethods module
 -----------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.baseDemultiplexMethods
@@ -20,7 +20,7 @@ singlecellmultiomics.modularDemultiplexer.baseDemultiplexMethods module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexedFastqConversion module
+modularDemultiplexer.demultiplexedFastqConversion module
 -----------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexedFastqConversion
@@ -28,7 +28,7 @@ singlecellmultiomics.modularDemultiplexer.demultiplexedFastqConversion module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexingStrategyLoader module
+modularDemultiplexer.demultiplexingStrategyLoader module
 -----------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexingStrategyLoader
@@ -36,7 +36,7 @@ singlecellmultiomics.modularDemultiplexer.demultiplexingStrategyLoader module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demux module
+modularDemultiplexer.demux module
 ------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demux
@@ -44,7 +44,7 @@ singlecellmultiomics.modularDemultiplexer.demux module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.headerCodecs module
+modularDemultiplexer.headerCodecs module
 -------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.headerCodecs

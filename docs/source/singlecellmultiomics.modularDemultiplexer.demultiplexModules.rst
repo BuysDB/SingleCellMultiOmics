@@ -1,10 +1,10 @@
-singlecellmultiomics.modularDemultiplexer.demultiplexModules package
+modularDemultiplexer.demultiplexModules package
 ====================================================================
 
 Submodules
 ----------
 
-singlecellmultiomics.modularDemultiplexer.demultiplexModules.BULK\_ILLUMINA module
+modularDemultiplexer.demultiplexModules.BULK\_ILLUMINA module
 ----------------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexModules.BULK_ILLUMINA
@@ -12,7 +12,7 @@ singlecellmultiomics.modularDemultiplexer.demultiplexModules.BULK\_ILLUMINA modu
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexModules.CELSeq1 module
+modularDemultiplexer.demultiplexModules.CELSeq1 module
 ---------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexModules.CELSeq1
@@ -20,7 +20,7 @@ singlecellmultiomics.modularDemultiplexer.demultiplexModules.CELSeq1 module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexModules.CELSeq2 module
+modularDemultiplexer.demultiplexModules.CELSeq2 module
 ---------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexModules.CELSeq2
@@ -28,7 +28,7 @@ singlecellmultiomics.modularDemultiplexer.demultiplexModules.CELSeq2 module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexModules.DamID module
+modularDemultiplexer.demultiplexModules.DamID module
 -------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexModules.DamID
@@ -36,7 +36,7 @@ singlecellmultiomics.modularDemultiplexer.demultiplexModules.DamID module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexModules.Hexamer module
+modularDemultiplexer.demultiplexModules.Hexamer module
 ---------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexModules.Hexamer
@@ -44,7 +44,7 @@ singlecellmultiomics.modularDemultiplexer.demultiplexModules.Hexamer module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexModules.MSPJI module
+modularDemultiplexer.demultiplexModules.MSPJI module
 -------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexModules.MSPJI
@@ -52,7 +52,7 @@ singlecellmultiomics.modularDemultiplexer.demultiplexModules.MSPJI module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexModules.NLAIII module
+modularDemultiplexer.demultiplexModules.NLAIII module
 --------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexModules.NLAIII
@@ -60,7 +60,7 @@ singlecellmultiomics.modularDemultiplexer.demultiplexModules.NLAIII module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexModules.chromium\_10x module
+modularDemultiplexer.demultiplexModules.chromium\_10x module
 ---------------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexModules.chromium_10x
@@ -68,7 +68,7 @@ singlecellmultiomics.modularDemultiplexer.demultiplexModules.chromium\_10x modul
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexModules.restrictionbisulfite module
+modularDemultiplexer.demultiplexModules.restrictionbisulfite module
 ----------------------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexModules.restrictionbisulfite
@@ -76,7 +76,7 @@ singlecellmultiomics.modularDemultiplexer.demultiplexModules.restrictionbisulfit
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexModules.scCHIC module
+modularDemultiplexer.demultiplexModules.scCHIC module
 --------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexModules.scCHIC
@@ -84,7 +84,7 @@ singlecellmultiomics.modularDemultiplexer.demultiplexModules.scCHIC module
    :show-inheritance:
    :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexModules.scartrace module
+modularDemultiplexer.demultiplexModules.scartrace module
 -----------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexModules.scartrace
