@@ -1,126 +1,133 @@
-singlecellmultiomics.universalBamTagger package
+universalBamTagger package
 ===============================================
 
 Submodules
 ----------
 
-singlecellmultiomics.universalBamTagger.4SUtagger module
+universalBamTagger.4SUtagger module
 --------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.4SUtagger
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.bamtagmultiome module
+universalBamTagger.bamtagmultiome module
 -------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.bamtagmultiome
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.customreads module
+universalBamTagger.customreads module
 ----------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.customreads
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.digest module
+universalBamTagger.digest module
 -----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.digest
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.mspjI module
+universalBamTagger.mspjI module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.mspjI
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.nlaIII module
+universalBamTagger.nlaIII module
 -----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.nlaIII
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.rna module
+universalBamTagger.rna module
 --------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.rna
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.scar module
+universalBamTagger.scar module
 ---------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.scar
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.scchic module
+universalBamTagger.scchic module
 -----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.scchic
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.tag module
+universalBamTagger.tag module
 --------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.tag
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.taps module
+universalBamTagger.tagging module
+------------------------------------------------------
+
+.. automodule:: singlecellmultiomics.universalBamTagger.tagging
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+universalBamTagger.taps module
 ---------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.taps
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.tapsTabulator module
+universalBamTagger.tapsTabulator module
 ------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.tapsTabulator
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.tapsTagger module
+universalBamTagger.tapsTagger module
 ---------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.tapsTagger
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.universalBamTagger.universalBamTagger module
+universalBamTagger.universalBamTagger module
 -----------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger.universalBamTagger
    :members:
-   :undoc-members:
    :show-inheritance:
-
+   :undoc-members:
 
 Module contents
 ---------------
 
 .. automodule:: singlecellmultiomics.universalBamTagger
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

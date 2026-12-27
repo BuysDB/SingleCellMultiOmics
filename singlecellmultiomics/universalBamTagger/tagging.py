@@ -11,9 +11,10 @@ import os
 import gzip
 
 def prefetch(contig, start, end, fetch_start,fetch_end,molecule_iterator_args):
-    """ Prefetch selected region
-    Prefetches
-        AlleleResolver
+    """Prefetch the selected region for prefetchable iterator arguments
+
+    Prefetches objects referenced by molecule_iterator_args, such as the
+    AlleleResolver, feature containers and mappability readers.
     """
 
     new_kwarg_dict = {}
@@ -54,7 +55,7 @@ def run_tagging_task(alignments, output,
         fetch_start (int) : Start fetching reads from this coordinate onwards
         fetch_end (int) : Stop fetching reads at this coordinate (exclusive)
 
-        molecule_iterator_class (class) : Class of the molecule iterator (not initialised, will be constructed using **molecule_iterator_args )
+        molecule_iterator_class (class) : Class of the molecule iterator (not initialised, will be constructed using ``**molecule_iterator_args``)
         molecule_iterator_args  (dict) : Arguments for the molecule iterator
 
     Returns:

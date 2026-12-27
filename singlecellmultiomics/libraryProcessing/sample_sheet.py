@@ -57,12 +57,14 @@ class SampleSheet:
 
     def index2well(self, layout_name: str) -> dict:
         """
-        Returns a dictionary index->well
-        {1: 'A1',
-         2: 'A2',
-         3: 'A3',
-         4: 'A4',
-         5: 'A5',
+        Returns a dictionary index->well::
+
+            {1: 'A1',
+             2: 'A2',
+             3: 'A3',
+             4: 'A4',
+             5: 'A5',
+             ...}
         """
         return {v:k for k,v in self['well2index'][self['layout_format'][layout_name]].items() }
 

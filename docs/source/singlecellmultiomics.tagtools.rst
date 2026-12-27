@@ -1,22 +1,21 @@
-singlecellmultiomics.tagtools package
+tagtools package
 =====================================
 
 Submodules
 ----------
 
-singlecellmultiomics.tagtools.tagtools module
+tagtools.tagtools module
 ---------------------------------------------
 
 .. automodule:: singlecellmultiomics.tagtools.tagtools
    :members:
-   :undoc-members:
    :show-inheritance:
-
+   :undoc-members:
 
 Module contents
 ---------------
 
 .. automodule:: singlecellmultiomics.tagtools
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

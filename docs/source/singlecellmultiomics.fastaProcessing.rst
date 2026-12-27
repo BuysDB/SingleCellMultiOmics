@@ -1,30 +1,45 @@
-singlecellmultiomics.fastaProcessing package
+fastaProcessing package
 ============================================
 
 Submodules
 ----------
 
-singlecellmultiomics.fastaProcessing.createMappabilityIndex module
+fastaProcessing.createMappabilityIndex module
 ------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.fastaProcessing.createMappabilityIndex
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.fastaProcessing.fastaMaskVariants module
+fastaProcessing.fastaCreateDict module
+-----------------------------------------------------------
+
+.. automodule:: singlecellmultiomics.fastaProcessing.fastaCreateDict
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+fastaProcessing.fastaHandle module
+-------------------------------------------------------
+
+.. automodule:: singlecellmultiomics.fastaProcessing.fastaHandle
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+fastaProcessing.fastaMaskVariants module
 -------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.fastaProcessing.fastaMaskVariants
    :members:
-   :undoc-members:
    :show-inheritance:
-
+   :undoc-members:
 
 Module contents
 ---------------
 
 .. automodule:: singlecellmultiomics.fastaProcessing
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

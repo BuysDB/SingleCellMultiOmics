@@ -1,11 +1,13 @@
-singlecellmultiomics package
+Package overview
 ============================
 
 Subpackages
 -----------
 
 .. toctree::
+   :maxdepth: 4
 
+   singlecellmultiomics.FACS
    singlecellmultiomics.alleleTools
    singlecellmultiomics.bamProcessing
    singlecellmultiomics.barcodeFileParser
@@ -16,6 +18,7 @@ Subpackages
    singlecellmultiomics.fragment
    singlecellmultiomics.libraryDetection
    singlecellmultiomics.libraryProcessing
+   singlecellmultiomics.methylation
    singlecellmultiomics.modularDemultiplexer
    singlecellmultiomics.molecule
    singlecellmultiomics.pyutils
@@ -24,23 +27,23 @@ Subpackages
    singlecellmultiomics.tagtools
    singlecellmultiomics.universalBamTagger
    singlecellmultiomics.utils
+   singlecellmultiomics.variants
 
 Submodules
 ----------
 
-singlecellmultiomics.version module
+version module
 -----------------------------------
 
 .. automodule:: singlecellmultiomics.version
    :members:
-   :undoc-members:
    :show-inheritance:
-
+   :undoc-members:
 
 Module contents
 ---------------
 
 .. automodule:: singlecellmultiomics
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

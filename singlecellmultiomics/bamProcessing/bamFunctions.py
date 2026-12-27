@@ -1094,7 +1094,7 @@ def mate_iter(alignments:pysam.AlignmentFile,
     Use skip_qcfail_reads=False to also get qc-failing reads
     Use skip_duplicate_reads=False to skip duplicate reads
 
-    **kwargs: keyword arguments to pass to alignments.fetch() (eg  {'contig':'chr1'})
+    ``**kwargs``: keyword arguments to pass to alignments.fetch() (eg  {'contig':'chr1'})
 
     """
     buffer =  dict()

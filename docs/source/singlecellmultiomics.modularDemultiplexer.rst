@@ -1,53 +1,61 @@
-singlecellmultiomics.modularDemultiplexer package
+modularDemultiplexer package
 =================================================
 
 Subpackages
 -----------
 
 .. toctree::
+   :maxdepth: 4
 
    singlecellmultiomics.modularDemultiplexer.demultiplexModules
 
 Submodules
 ----------
 
-singlecellmultiomics.modularDemultiplexer.baseDemultiplexMethods module
+modularDemultiplexer.baseDemultiplexMethods module
 -----------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.baseDemultiplexMethods
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexedFastqConversion module
+modularDemultiplexer.demultiplexedFastqConversion module
 -----------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexedFastqConversion
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demultiplexingStrategyLoader module
+modularDemultiplexer.demultiplexingStrategyLoader module
 -----------------------------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demultiplexingStrategyLoader
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.modularDemultiplexer.demux module
+modularDemultiplexer.demux module
 ------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer.demux
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
+modularDemultiplexer.headerCodecs module
+-------------------------------------------------------------
+
+.. automodule:: singlecellmultiomics.modularDemultiplexer.headerCodecs
+   :members:
+   :show-inheritance:
+   :undoc-members:
 
 Module contents
 ---------------
 
 .. automodule:: singlecellmultiomics.modularDemultiplexer
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

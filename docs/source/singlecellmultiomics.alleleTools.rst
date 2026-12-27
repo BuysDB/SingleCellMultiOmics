@@ -1,22 +1,29 @@
-singlecellmultiomics.alleleTools package
+alleleTools package
 ========================================
 
 Submodules
 ----------
 
-singlecellmultiomics.alleleTools.alleleTools module
+alleleTools.alleleTools module
 ---------------------------------------------------
 
 .. automodule:: singlecellmultiomics.alleleTools.alleleTools
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
+alleleTools.heterozygousSNPedit module
+-----------------------------------------------------------
+
+.. automodule:: singlecellmultiomics.alleleTools.heterozygousSNPedit
+   :members:
+   :show-inheritance:
+   :undoc-members:
 
 Module contents
 ---------------
 
 .. automodule:: singlecellmultiomics.alleleTools
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

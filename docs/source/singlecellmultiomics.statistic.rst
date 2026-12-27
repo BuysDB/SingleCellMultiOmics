@@ -1,134 +1,149 @@
-singlecellmultiomics.statistic package
+statistic package
 ======================================
 
 Submodules
 ----------
 
-singlecellmultiomics.statistic.allele module
+statistic.allele module
 --------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.allele
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.cellreadcount module
+statistic.cellreadcount module
 ---------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.cellreadcount
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.conversions module
+statistic.conversions module
 -------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.conversions
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.datatype module
+statistic.datatype module
 ----------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.datatype
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.fragmentsize module
+statistic.fragmentsize module
 --------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.fragmentsize
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.mappingquality module
+statistic.lorenz module
+--------------------------------------------
+
+.. automodule:: singlecellmultiomics.statistic.lorenz
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+statistic.mappingquality module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.mappingquality
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.methylation module
+statistic.methylation module
 -------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.methylation
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.oversequencing module
+statistic.oversequencing module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.oversequencing
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.plate module
+statistic.plate module
 -------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.plate
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.readcount module
+statistic.plate2 module
+--------------------------------------------
+
+.. automodule:: singlecellmultiomics.statistic.plate2
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+statistic.readcount module
 -----------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.readcount
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.rejectionreasons module
+statistic.rejectionreasons module
 ------------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.rejectionreasons
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.scchicligation module
+statistic.scchicligation module
 ----------------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.scchicligation
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.statistic module
+statistic.statistic module
 -----------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.statistic
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.tag module
+statistic.tag module
 -----------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.tag
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
-singlecellmultiomics.statistic.trimming module
+statistic.trimming module
 ----------------------------------------------
 
 .. automodule:: singlecellmultiomics.statistic.trimming
    :members:
-   :undoc-members:
    :show-inheritance:
-
+   :undoc-members:
 
 Module contents
 ---------------
 
 .. automodule:: singlecellmultiomics.statistic
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

@@ -1655,6 +1655,7 @@ class Molecule():
 
     def get_span_sequence(self, reference=None):
         """Obtain the sequence between the start and end of the molecule
+
         Args:
             reference(pysam.FastaFile) : reference  to use.
                 If not specified `self.reference` is used
@@ -1760,8 +1761,7 @@ class Molecule():
     def get_safely_aligned_length(self):
         """Get the amount of safely aligned bases (excludes primers)
         Returns:
-            aligned_bases (int) : Amount of safely aligned bases
-             or None when this cannot be determined because both mates are not mapped
+            aligned_bases (int) : Amount of safely aligned bases, or None when this cannot be determined because both mates are not mapped
         """
         if self.spanStart is None or self.spanEnd is None:
             return None
@@ -2358,13 +2358,14 @@ class Molecule():
 
         Args:
             allele_resolver(singlecellmultiomics.alleleTools.AlleleResolver)  : resolver used
-            return_allele_informative_base_dict(bool) : return dictionary containing the bases used for allele determination
-            defaultdict(list,
-            {'allele1': [
-              ('chr18', 410937, 'T'),
-              ('chr18', 410943, 'G'),
-              ('chr18', 410996, 'G'),
-              ('chr18', 411068, 'A')]})
+            return_allele_informative_base_dict(bool) : return dictionary containing the bases used for allele determination, for example::
+
+                defaultdict(list,
+                {'allele1': [
+                  ('chr18', 410937, 'T'),
+                  ('chr18', 410943, 'G'),
+                  ('chr18', 410996, 'G'),
+                  ('chr18', 411068, 'A')]})
 
         Returns:
             { 'allele_a': likelihood, 'allele_b':likelihood }
@@ -2384,12 +2385,13 @@ class Molecule():
 
         Args:
             allele_resolver(singlecellmultiomics.alleleTools.AlleleResolver)  : resolver used
-            return_allele_informative_base_dict(bool) : return dictionary containing the bases used for allele determination
-            defaultdict(list,
-            {'allele1': [('chr18', 410937, 'T'),
-              ('chr18', 410943, 'G'),
-              ('chr18', 410996, 'G'),
-              ('chr18', 411068, 'A')]})
+            return_allele_informative_base_dict(bool) : return dictionary containing the bases used for allele determination, for example::
+
+                defaultdict(list,
+                {'allele1': [('chr18', 410937, 'T'),
+                  ('chr18', 410943, 'G'),
+                  ('chr18', 410996, 'G'),
+                  ('chr18', 411068, 'A')]})
 
         Returns:
             alleles(set( str )) : Set of strings containing associated alleles

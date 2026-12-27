@@ -625,7 +625,7 @@ def run_multiome_tagging(args):
 
         unphased_alleles(str) : Path to VCF containing unphased germline SNPs
 
-        mapfile (str) : 'Path to /*.safe.bgzf file, used to decide if molecules are uniquely mappable, generate one using createMapabilityIndex.py
+        mapfile (str) : Path to `/*.safe.bgzf` file, used to decide if molecules are uniquely mappable, generate one using createMapabilityIndex.py
 
         annotmethod (int) : Annotation resolving method. 0: molecule consensus aligned blocks. 1: per read per aligned base
 
@@ -1183,7 +1183,7 @@ def run_multiome_tagging(args):
 
             final_status = args.o.replace('.bam','.status.txt')
             # Create list of output files
-            command = f'samtools merge -@ 4 -c {args.o} {" ".join(files_to_merge)} && samtools index {args.o} && rm {temp_prefix}*.ba* && rm {temp_prefix}*.status.txt && echo "All done" > {final_status}'
+            command = f'samtools merge -@ 4 -c {args.o} {" ".join(files_to_merge)} && samtools index {args.o} && rm -f {temp_prefix}*.ba* && rm -f {temp_prefix}*.status.txt && echo "All done" > {final_status}'
 
             final_job_id = submit_job(f'{command};', job_name=job, target_directory=cluster_file_folder,  working_directory=None,
                            threads_n=4, memory_gb=10, time_h=args.time, scheduler=args.sched, copy_env=True,

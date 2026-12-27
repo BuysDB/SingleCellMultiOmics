@@ -114,14 +114,12 @@ class BlockZip():
 
     def __getitem__(self, contig_position_strand):
         """Obtain data at the supplied contig position and strand
+
         Args:
-            contig_position_strand : tuple of (
-                contig(str)
-                postion(int)
-                strand(bool))
+            contig_position_strand : tuple of (contig(str), postion(int), strand(bool))
+
         Returns:
-            result (str) : data stored for the genomic location, returns None
-            when no data is available
+            result (str) : data stored for the genomic location, returns None when no data is available
         """
         contig, position, strand = contig_position_strand
         if contig not in self.cache and contig in self.index:

@@ -31,6 +31,8 @@ setup(
     license='MIT',
     packages=find_namespace_packages(),
 
+    python_requires='>=3.13',
+
     scripts=[
         # Demultiplexing
         'singlecellmultiomics/modularDemultiplexer/demux.py',
@@ -137,14 +139,16 @@ setup(
    ],
     setup_requires=["pytest-runner"],
     tests_require=["pytest"],
+    extras_require={'test': []},
 
     include_package_data=True,
 
     classifiers=[
         'Development Status :: 3 - Alpha',
         'Intended Audience :: Science/Research',
-        'Programming Language :: Python :: 3.6',
-        'Programming Language :: Python :: 3.7',
+        'Programming Language :: Python :: 3.13',
+        'Programming Language :: Python :: 3.14',
+        'Programming Language :: Python :: 3.15',
          'License :: OSI Approved :: MIT License'
         ]
 )
