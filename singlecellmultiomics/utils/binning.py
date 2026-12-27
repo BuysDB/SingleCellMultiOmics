@@ -5,28 +5,16 @@ def coordinate_to_sliding_bin_locations(dp, bin_size, sliding_increment):
     """
     Convert a single value to a list of overlapping bins
 
-    Parameters
-    -----   -----
-    point : int
-        coordinate to look up
+    Args:
+        point (int): coordinate to look up
+        bin_size (int): bin size
+        sliding_increment (int): sliding window offset, this is the increment between bins
 
-    bin_size : int
-        bin size
-
-    sliding_increment : int
-        sliding window offset, this is the increment between bins
-
-    Returns
-    -------
-    start : int
-        the start coordinate of the first overlapping bin
-    end :int
-        the end of the last overlapping bin
-
-    start_id : int
-        the index of the first overlapping bin
-    end_id : int
-        the index of the last overlapping bin
+    Returns:
+        start (int): the start coordinate of the first overlapping bin
+        end (int): the end of the last overlapping bin
+        start_id (int): the index of the first overlapping bin
+        end_id (int): the index of the last overlapping bin
 
     """
     start_id = int(np.ceil(((dp - bin_size) / sliding_increment)))
@@ -66,11 +54,11 @@ def bp_chunked(job_generator, bp_per_job):
     """ Chunk an iterator containing coordinate sorted tasks in chunks of a total size of roughly bp_per_job
 
     Args:
-        job_generator : iterable of commands, format (contig, start, end, *task)
+        job_generator : iterable of commands, format ``(contig, start, end, *task)``
         bp_per_job (int) : Amount of bp per chunk of jobs/tasks
 
     Yields:
-        chunk(list) :  [(contig, start, end, *task),(contig, start, end, *task),..]
+        chunk(list) :  ``[(contig, start, end, *task),(contig, start, end, *task),..]``
 
     @todo: contig is not used, this function expects that only bins on a single contig are supplied
     """

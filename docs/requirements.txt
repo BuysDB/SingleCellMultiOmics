@@ -2,9 +2,13 @@
 # Heavy native/workflow dependencies (cutadapt, pyBigWig, sklearn,
 # statsmodels, snakemake) are intentionally NOT installed here; they are
 # replaced by autodoc_mock_imports in docs/conf.py.
-sphinx>=7,<9
-sphinx_rtd_theme
-numpy<2
+sphinx>=9.2,<10
+sphinx_rtd_theme>=3.1
+# renders README.md into the docs landing page (docs/index.rst)
+myst-parser
+# floor for patched docutils (TeX-injection/XSS fixed in 0.23.1);
+docutils>=0.23.1
+numpy
 pandas
 scipy
 matplotlib

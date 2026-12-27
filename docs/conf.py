@@ -44,6 +44,7 @@ autodoc_mock_imports = [
 # ones.
 extensions = [
     "sphinx_rtd_theme",
+    'myst_parser',
     'sphinx.ext.autosummary',
     'sphinx.ext.autodoc',
     'sphinx.ext.coverage',
@@ -63,7 +64,7 @@ napoleon_use_admonition_for_references = False
 napoleon_use_ivar = False
 napoleon_use_param = True
 napoleon_use_rtype = True
-add_module_names = True
+add_module_names = False
 
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['_templates']
@@ -72,7 +73,7 @@ templates_path = ['_templates']
 # You can specify multiple suffix as a list of string:
 #
 # source_suffix = ['.rst', '.md']
-source_suffix = '.rst'
+source_suffix = {'.rst': 'restructuredtext', '.md': 'markdown'}
 
 # The master toctree document.
 master_doc = 'index'
@@ -122,6 +123,35 @@ html_theme = 'sphinx_rtd_theme'
 # documentation.
 #
 # html_theme_options = {}
+html_theme_options = {
+    # keep the sidebar tree collapsed by default; the module tree is deep
+    'collapse_navigation': True,
+    'navigation_depth': 3,
+    'prev_next_buttons_location': 'bottom',
+    'style_external_links': True,
+}
+
+# Trim the common package prefix from the Python Module Index so it groups
+# by subpackage instead of everything landing under "S".
+# NB: Sphinx 9 reads this base name, not html_modindex_common_prefix.
+modindex_common_prefix = ['singlecellmultiomics.']
+
+
+def _shorten_module_index(app, pagename, templatename, context, doctree):
+    """Show module names without the 'singlecellmultiomics.' prefix.
+
+    modindex_common_prefix only changes how entries are sorted and grouped;
+    Sphinx always re-prepends the stripped text for display. Rewriting the
+    entry names here (display only) keeps links/anchors fully qualified.
+    """
+    if pagename != 'py-modindex':
+        return
+    prefix = 'singlecellmultiomics.'
+    context['content'] = [
+        (letter, [entry._replace(name=entry.name.removeprefix(prefix))
+                  for entry in entries])
+        for letter, entries in context['content']
+    ]
 
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
@@ -184,3 +214,7 @@ texinfo_documents = [
      author, 'SingleCellMultiOmics', 'One line description of project.',
      'Miscellaneous'),
 ]
+
+
+def setup(app):
+    app.connect('html-page-context', _shorten_module_index)
