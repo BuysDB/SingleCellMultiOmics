@@ -201,7 +201,13 @@ def submit_job(command,  target_directory,  working_directory,
             return job_id.strip()
         elif scheduler=='local':
             # Run the job now:
-            os.system(f'bash {jobfile} 2>{stderr} >{stdout}')
+            exit_status = os.system(f'bash {jobfile} 2>{stderr} >{stdout}')
+            if exit_status != 0:
+                exit_code = os.waitstatus_to_exitcode(exit_status)
+                raise ValueError(
+                    f'Local job failed with exit code {exit_code}.\n'
+                    f'Command: {command}\n'
+                    f'The standard error of the job was written to: {stderr}')
 
     else:
         print('# use the command below to submit your job:')
